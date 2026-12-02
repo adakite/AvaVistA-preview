@@ -46,13 +46,28 @@ and quantitative analysis.
 
 ## Downloads
 
-| Platform | Architecture | Distribution |
-|:---|:---|:---|
-| macOS | Apple Silicon | DMG |
-| Linux | x86_64 | AppImage |
-| Windows | x86_64 | Portable executable |
+**Technology Preview — v0.3.0-alpha.9c**
 
-**[GitHub Releases](https://github.com/adakite/AvaVistA-preview/releases)**
+| Platform | Architecture | Download | Size |
+|:---|:---|:---|---:|
+| macOS | Apple Silicon | [Download DMG](https://github.com/adakite/AvaVistA-preview/releases/download/v0.3.0-alpha.9c/AvaVista-RS-0.3.0-alpha.9c-macos-arm64-gpu.dmg) | 5.39 MB |
+| Linux | x86_64 | [Download AppImage](https://github.com/adakite/AvaVistA-preview/releases/download/v0.3.0-alpha.9c/AvaVista-RS-0.3.0-alpha.9c-linux-x64-gpu.AppImage) | 6.82 MB |
+| Windows | x86_64 | [Download EXE](https://github.com/adakite/AvaVistA-preview/releases/download/v0.3.0-alpha.9c/AvaVista-RS-0.3.0-alpha.9c-windows-x64-gpu.exe) | 12.15 MB |
+
+Free to use under the MIT License.
+
+[Release notes, checksums and licenses](https://github.com/adakite/AvaVistA-preview/releases/tag/v0.3.0-alpha.9c)
+
+### Installation
+
+- **macOS:** Open the DMG and copy the application to Applications.
+  The preview is not notarized.
+- **Linux:** Make the AppImage executable with `chmod +x`
+  and launch it. System graphics libraries may be required.
+- **Windows:** Download and launch the portable executable.
+
+This is an experimental technology preview.
+Platform-specific runtime compatibility is still being evaluated.
 
 ## Science & Studio
 
