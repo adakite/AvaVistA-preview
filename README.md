@@ -1,18 +1,24 @@
+<div align="center">
+
 <img src="assets/branding/icon.png" width="92" alt="AvaVistA Studio icon">
 
-# AvaVistA Studio
+<h1>AvaVistA Studio</h1>
 
-**Scientific visualization and analysis of avalanche flows**
+<p><strong>Scientific visualization and analysis of avalanche flows</strong></p>
 
-**Technology Preview II — `v0.4.0-beta.1-dev.5f.2`**
+<p><strong>Technology Preview II — v0.4.0-beta.1-dev.5f.2</strong></p>
+
+<a href="assets/media/avavista-preview.mp4"><img src="assets/media/preview.gif" width="100%" alt="Animated AvaVistA demonstration; click to open the full video"></a>
+
+<p><a href="assets/media/avavista-preview.mp4">Watch the full preview video</a></p>
+
+</div>
+
+*Legacy demonstration from v0.3.0-alpha.9c; its source-path field is redacted. The clip shows an earlier AvaVistA RS interface, not the current Studio baseline.*
 
 AvaVistA Studio is a scientific post-processing environment for exploring simulation results of gravitational and hydro-gravitational flows. Developed by Antoine Lucas at IPGP/CNRS within the PHYGRAV platform, it reads simulation outputs; it is **not a numerical solver**.
 
 > **Preview distribution:** The prerelease is being prepared and is not yet available for public download. Do not use private Actions artifacts as public download links. Once approved and published, packages will appear on the [GitHub Releases page](https://github.com/adakite/AvaVistA-preview/releases).
-
-![AvaVistA Studio viewport and scene controls](assets/screenshots/studio-viewport.jpg)
-
-*Studio viewport from an earlier development build (`beta1-dev.5a.4`); source path redacted. Display settings do not alter simulation values.*
 
 ## What it is for
 
@@ -67,6 +73,10 @@ The centre-of-mass velocity `dG/dt` is not generally the mass-weighted material 
 Graphical transformations—including terrain appearance, vertical display scaling, interpolation, glyph size and camera changes—do not modify the scientific data. Reconstructed particles and surfaces are identified as visual representations rather than native material trajectories.
 
 ## Gallery
+
+![AvaVistA Studio viewport and scene controls](assets/screenshots/studio-viewport.jpg)
+
+*Studio viewport from an earlier development build (`beta1-dev.5a.4`); source path redacted. Display settings do not alter simulation values.*
 
 ![Comparative SHALTOP virtual gauges and native-grid time series](assets/screenshots/studio-gauges.jpg)
 
