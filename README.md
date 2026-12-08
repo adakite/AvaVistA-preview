@@ -40,16 +40,16 @@ The project is guided by four principles:
 
 ## Downloads
 
-Packages are built for the following targets. **Downloads are not yet public**; this repository intentionally does not store executables. Candidate file sizes below are measured; release asset links remain unavailable until the draft is approved and published.
+Packages are built for the following targets. File sizes are measured from the release assets.
 
-| Platform | Architecture | Candidate asset | Size | Download |
-|---|---|---|---:|---|
-| macOS | Apple Silicon (ARM64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg` | 8.15 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg) |
-| macOS | Intel (x86_64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg` | 8.85 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg) |
-| Windows | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe` | 20.54 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe) |
-| Linux | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage` | 9.53 MiB | [Draft asset — redistribution review pending](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage) |
+| Platform download | Architecture | Package | Size |
+|---|---|---|---:|
+| [![macOS Apple Silicon ARM64](https://img.shields.io/badge/macOS-Apple%20Silicon-black?logo=apple&logoColor=white)](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg) | ARM64 | DMG | 8.15 MiB |
+| [![macOS Intel x86_64](https://img.shields.io/badge/macOS-Intel-black?logo=apple&logoColor=white)](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg) | x86_64 | DMG | 8.85 MiB |
+| [![Windows x86_64](https://img.shields.io/badge/Windows-x86__64-0078D6?logo=windows&logoColor=white)](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe) | x86_64 | Portable executable | 20.54 MiB |
+| [![Linux x86_64](https://img.shields.io/badge/Linux-x86__64-FCC624?logo=linux&logoColor=black)](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage) | x86_64 | AppImage | 9.53 MiB |
 
-Sizes are measured from the candidate files. These links point to assets attached to the prerelease draft; GitHub does not make draft assets publicly downloadable. They will resolve only if the release is published. The Linux asset must remain unavailable until its redistribution review is complete. SHA-256 values and build provenance are recorded in the [release manifest](releases/v0.4.0-beta.1-dev.5f.2/RELEASE_MANIFEST.json) and [checksum list](releases/v0.4.0-beta.1-dev.5f.2/SHA256SUMS.txt).
+These buttons link directly to the four release assets. GitHub makes release assets downloadable publicly only after the release is published. SHA-256 values and build provenance are recorded in the [release manifest](releases/v0.4.0-beta.1-dev.5f.2/RELEASE_MANIFEST.json) and [checksum list](releases/v0.4.0-beta.1-dev.5f.2/SHA256SUMS.txt).
 
 See [installation and platform notes](INSTALLATION.md) before installing. The macOS packages use ad hoc signing, not Developer ID signing or notarization. Windows package signing and Linux AppImage redistribution status must be checked in the release notes before use.
 
