@@ -1,25 +1,105 @@
-# Installation
+# Installing AvaVistA Studio
 
-Technology Preview II packages are not yet publicly available. When approved, download only from the [AvaVistA-preview GitHub Releases](https://github.com/adakite/AvaVistA-preview/releases) page. Confirm the release version, platform, SHA-256 checksum and release-specific third-party notices before opening a package.
+**Technology Preview II — v0.4.0-beta.1-dev.5f.2**
 
-The four package files are distributed through GitHub Releases, not committed to this repository. Their public download URLs and final sizes will be shown on the release page after publication. Do not use private Actions artifact URLs.
+AvaVistA Studio is a standalone, GPU-accelerated scientific visualization and analysis application. No Python environment, Rust compiler or numerical solver installation is required.
 
-## macOS (Apple Silicon and Intel)
+## Downloads
 
-Choose the DMG matching the Mac's processor architecture: ARM64 for Apple Silicon or x86_64 for Intel. Verify its SHA-256 against the release checksum. The packages use **ad hoc code signing**; no Developer ID signature or notarization is asserted. macOS may warn that the developer cannot be verified. Do not disable Gatekeeper globally or override a warning unless you have independently verified the package and accept the risk.
+Download the package corresponding to your operating system from the [GitHub Releases page](https://github.com/adakite/AvaVistA-preview/releases).
 
-## Windows (x86_64)
+| Platform | Architecture | Package |
+|---|---|---|
+| macOS | Apple Silicon (M1 and later) | DMG |
+| macOS | Intel (64-bit) | DMG |
+| Windows | x86_64 | Portable executable |
+| Linux | x86_64 | AppImage |
 
-Download the x86_64 portable executable. Verify the SHA-256 checksum before running it. The package is not represented as Authenticode-signed; Windows SmartScreen may show a warning. A successful build does not certify GUI or GPU compatibility on a particular system.
+## macOS
 
-## Linux (x86_64)
+1. Download the DMG corresponding to your Mac's processor.
+2. Open the downloaded DMG.
+3. Drag AvaVistA Studio into your Applications folder.
+4. Launch AvaVistA Studio from Applications.
 
-The candidate package is an AppImage. Its public redistribution remains subject to review; it is not available for installation until that review is complete and the release is approved. When released, check the notes for supported runtime requirements and verify the checksum. GPU driver, desktop and system-library compatibility vary.
+The preview builds are ad hoc signed but are not notarized by Apple. On first launch, macOS may display a security warning. If you have verified the downloaded package and trust its origin, you can authorize the application under **System Settings → Privacy & Security → Open Anyway**.
 
-## Platform qualification
+## Windows
 
-The Apple Silicon DMG passed local integrity and ad hoc signature checks and received local graphical validation. The Intel macOS, Windows and Linux builds completed in GitHub Actions, but successful compilation/packaging is not the same as interactive GUI, GPU, or hardware qualification.
+1. Download the Windows executable.
+2. Save it in a folder of your choice.
+3. Double-click the executable to launch AvaVistA Studio.
 
-## Data safety
+AvaVistA Studio is portable and does not require an installer or administrator privileges for normal use.
 
-AvaVistA reads simulation outputs; it does not run the numerical solvers. Keep an unmodified copy of the input data and record its origin, solver/version, units and time-axis quality. Do not distribute confidential or unpublished simulation data with bug reports.
+Windows SmartScreen may display a warning for the unsigned preview executable.
+
+## Linux
+
+1. Download the Linux AppImage.
+2. Make it executable.
+3. Launch it.
+
+From a terminal:
+
+```bash
+chmod +x AvaVistA-Studio-*-linux-x64-gpu.AppImage
+./AvaVistA-Studio-*-linux-x64-gpu.AppImage
+```
+
+If FUSE is unavailable on your system, try:
+
+```bash
+./AvaVistA-Studio-*-linux-x64-gpu.AppImage --appimage-extract-and-run
+```
+
+## Graphics requirements
+
+AvaVistA Studio uses native GPU-accelerated rendering through wgpu.
+
+| Platform | Graphics backend |
+|---|---|
+| macOS | Metal |
+| Windows | Direct3D 12 or Vulkan |
+| Linux | Vulkan |
+
+An up-to-date graphics driver is recommended, particularly for large simulations and complex 3D scenes.
+
+## Getting started
+
+Once AvaVistA Studio is running:
+
+1. Drag and drop a supported simulation directory or archive into the main viewport.
+2. Select a physical field in the scientific workspace.
+3. Navigate through the simulation using the timeline.
+4. Explore the scene using the interactive 3D camera.
+5. Add virtual instruments, compute physical diagnostics or explore Research maps where supported.
+6. Generate a scientific report from your completed analyses.
+
+AvaVistA Studio supports simulation outputs from:
+
+- SHALTOP
+- MATTER
+- r.avaflow
+- AvaFrame
+- Landslide-HySEA
+
+Available visualization and analysis features depend on the simulation engine and its output data.
+
+The integrated **Help** menu provides scientific definitions, calculation methods, visualization conventions and solver references.
+
+## About this preview
+
+Technology Preview II is a development version intended for scientific exploration and user feedback.
+
+Please report technical issues through [GitHub Issues](https://github.com/adakite/AvaVistA-preview/issues), including your operating system, GPU, AvaVistA version and simulation engine.
+
+Package checksums, third-party notices and release information are available alongside the downloads.
+
+---
+
+**AvaVistA Studio**
+
+Developed by Antoine Lucas — IPGP · CNRS
+
+[geophysx.edu.eu.org](https://geophysx.edu.eu.org)
