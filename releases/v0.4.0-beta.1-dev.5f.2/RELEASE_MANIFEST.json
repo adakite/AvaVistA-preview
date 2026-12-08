@@ -1,0 +1,60 @@
+{
+  "product": "AvaVistA Studio",
+  "release": "v0.4.0-beta.1-dev.5f.2",
+  "release_type": "prerelease draft",
+  "scientific_baseline_commit": "67deb78bf9cbce2c70c8d1f03f15632c0f27cdc1",
+  "packaging_commit": "2aeb8dd98f50dbe50442fa5b3b2a36f765f19eb2",
+  "packaging_workflow_run": "48072330388",
+  "artifacts": [
+    {
+      "filename": "AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg",
+      "platform": "macOS",
+      "architecture": "arm64",
+      "format": "DMG",
+      "size_bytes": 8548499,
+      "sha256": "9a081ab87d9cacfb50028fbade445570c0c6791037abc9ec47602fa13c4febe7",
+      "built_at": "2026-12-08T14:35:23+01:00",
+      "build_features": "local build; GPU package; SpaceMouse feature status unverified",
+      "validation": "local integrity/signature checks and graphical validation completed"
+    },
+    {
+      "filename": "AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg",
+      "platform": "macOS",
+      "architecture": "x86_64",
+      "format": "DMG",
+      "size_bytes": 9283367,
+      "sha256": "7afed26eb79aa73afaf41c02ad3cef415c6670ca884349275e83be804c7e42c4",
+      "built_at": "2026-12-08T13:59:05Z",
+      "build_features": "GitHub Actions build; GPU package; default features",
+      "validation": "packaging completed; GUI/GPU runtime not qualified"
+    },
+    {
+      "filename": "AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe",
+      "platform": "Windows",
+      "architecture": "x86_64",
+      "format": "portable executable",
+      "size_bytes": 21541376,
+      "sha256": "8c5437185a68c879fe5433cc1d20117bbcfbc02ca2e906c1877baabcaeaf0d8a",
+      "built_at": "2026-12-08T13:51:12Z",
+      "build_features": "GitHub Actions build; GPU package; default features",
+      "validation": "packaging completed; GUI/GPU runtime not qualified"
+    },
+    {
+      "filename": "AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage",
+      "platform": "Linux",
+      "architecture": "x86_64",
+      "format": "AppImage",
+      "size_bytes": 9992696,
+      "sha256": "f55f069ad2d7b70aed09eb9b6af9289bf6ba8db043b1050f5e1e923e9aae8101",
+      "built_at": "2026-12-08T13:46:30Z",
+      "build_features": "GitHub Actions build; GPU package; default features",
+      "validation": "packaging completed; GUI/GPU runtime not qualified; redistribution review pending"
+    }
+  ],
+  "notes": [
+    "The local ARM64 build has no retained build manifest; do not claim SpaceMouse support until the feature is verified.",
+    "The Linux AppImage must not be published until runtime redistribution terms are reviewed.",
+    "The remote CI artifacts were built successfully; cross-platform interactive GUI/GPU qualification is not claimed.",
+    "The remote workflow dependency notice is included; its applicability and completeness for the local ARM64 build require review."
+  ]
+}

@@ -1,0 +1,4 @@
+9a081ab87d9cacfb50028fbade445570c0c6791037abc9ec47602fa13c4febe7  AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg
+7afed26eb79aa73afaf41c02ad3cef415c6670ca884349275e83be804c7e42c4  AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg
+8c5437185a68c879fe5433cc1d20117bbcfbc02ca2e906c1877baabcaeaf0d8a  AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe
+f55f069ad2d7b70aed09eb9b6af9289bf6ba8db043b1050f5e1e923e9aae8101  AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage
