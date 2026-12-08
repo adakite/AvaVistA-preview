@@ -10,6 +10,7 @@ keywords:
   - scientific visualization
   - gravitational mass flows
   - hydro-gravitational flows
+  - avalanche
 license: MIT
 repository-code: "https://github.com/adakite/AvaVistA-preview"
 url: "https://geophysx.edu.eu.org"
