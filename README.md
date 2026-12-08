@@ -8,6 +8,13 @@
 
 <p><strong>Technology Preview II — v0.4.0-beta.1-dev.5f.2</strong></p>
 
+<p>
+  <img src="https://img.shields.io/badge/Rust-native-orange" alt="Rust">
+  <img src="https://img.shields.io/badge/Rendering-GPU-blue" alt="GPU rendering">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License">
+  <img src="https://img.shields.io/badge/Status-Technology_Preview-purple" alt="Technology Preview">
+</p>
+
 <a href="assets/media/avavista-preview.mp4"><img src="assets/media/preview.gif" width="100%" alt="Animated AvaVistA demonstration; click to open the full video"></a>
 
 <p><a href="assets/media/avavista-preview.mp4">Watch the full preview video</a></p>
@@ -37,12 +44,12 @@ Packages are built for the following targets. **Downloads are not yet public**; 
 
 | Platform | Architecture | Candidate asset | Size | Download |
 |---|---|---|---:|---|
-| macOS | Apple Silicon (ARM64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg` | 8.15 MiB | Draft; unpublished |
-| macOS | Intel (x86_64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg` | 8.85 MiB | Draft; unpublished |
-| Windows | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe` | 20.54 MiB | Draft; unpublished |
-| Linux | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage` | 9.53 MiB | Draft; redistribution review required |
+| macOS | Apple Silicon (ARM64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg` | 8.15 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-arm64-gpu.dmg) |
+| macOS | Intel (x86_64) | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg` | 8.85 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-macos-intel-gpu.dmg) |
+| Windows | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe` | 20.54 MiB | [Draft asset](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-windows-x64-gpu.exe) |
+| Linux | x86_64 | `AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage` | 9.53 MiB | [Draft asset — redistribution review pending](https://github.com/adakite/AvaVistA-preview/releases/download/v0.4.0-beta.1-dev.5f.2/AvaVistA-Studio-0.4.0-beta.1-dev.5f.2-linux-x64-gpu.AppImage) |
 
-Sizes are measured from the candidate files. The [release page](https://github.com/adakite/AvaVistA-preview/releases) currently does not offer these downloads; do not treat private Actions artifacts as public links. SHA-256 values and build provenance are recorded in the [release manifest](releases/v0.4.0-beta.1-dev.5f.2/RELEASE_MANIFEST.json) and [checksum list](releases/v0.4.0-beta.1-dev.5f.2/SHA256SUMS.txt).
+Sizes are measured from the candidate files. These links point to assets attached to the prerelease draft; GitHub does not make draft assets publicly downloadable. They will resolve only if the release is published. The Linux asset must remain unavailable until its redistribution review is complete. SHA-256 values and build provenance are recorded in the [release manifest](releases/v0.4.0-beta.1-dev.5f.2/RELEASE_MANIFEST.json) and [checksum list](releases/v0.4.0-beta.1-dev.5f.2/SHA256SUMS.txt).
 
 See [installation and platform notes](INSTALLATION.md) before installing. The macOS packages use ad hoc signing, not Developer ID signing or notarization. Windows package signing and Linux AppImage redistribution status must be checked in the release notes before use.
 
