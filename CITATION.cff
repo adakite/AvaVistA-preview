@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use AvaVistA Studio, cite the software version and describe the simulation solver, output profile, analysis settings, and data provenance."
+title: "AvaVistA Studio"
+version: "0.4.0-beta.1-dev.5f.2"
+authors:
+  - family-names: Lucas
+    given-names: Antoine
+    affiliation: "Institut de physique du globe de Paris (IPGP), CNRS"
+keywords:
+  - scientific visualization
+  - gravitational mass flows
+  - hydro-gravitational flows
+license: MIT
+repository-code: "https://github.com/adakite/AvaVistA-preview"
+url: "https://geophysx.edu.eu.org"
